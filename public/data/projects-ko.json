@@ -1,0 +1,58 @@
+{
+  "projects": [
+    {
+      "id": "oudomxay-solar",
+      "title": "우돔싸이 100MW 태양광 발전소",
+      "category": "Solar Energy",
+      "location": "우돔싸이, 라오스",
+      "capacity": "100MW",
+      "status": "개발 중",
+      "description": "라오스 최대 규모의 태양광 발전 프로젝트로, 연간 150GWh의 청정 전력을 생산하여 약 60,000가구에 전력을 공급합니다.",
+      "image": "/projects/solar-1.jpg",
+      "features": [
+        "100MW 태양광 발전 시스템",
+        "연간 150GWh 전력 생산",
+        "60,000가구 전력 공급",
+        "연간 75,000톤 CO₂ 감축"
+      ],
+      "timeline": "2024-2026",
+      "carbonReduction": "75,000 tCO₂/year"
+    },
+    {
+      "id": "biogas-ess",
+      "title": "바이오가스 + ESS 프로젝트",
+      "category": "Biogas & Storage",
+      "location": "비엔티안, 라오스",
+      "capacity": "5MW + 10MWh",
+      "status": "운영 중",
+      "description": "친환경 농장의 바이오가스와 ESS를 결합한 통합 에너지 시스템으로 안정적인 전력 공급과 탄소 감축을 동시에 실현합니다.",
+      "image": "/projects/biogas-1.jpg",
+      "features": [
+        "20개 친환경 농장 연계",
+        "5MW 바이오가스 발전",
+        "10MWh ESS 에너지 저장",
+        "연간 25,000톤 CO₂ 감축"
+      ],
+      "timeline": "2023-2024",
+      "carbonReduction": "25,000 tCO₂/year"
+    },
+    {
+      "id": "ev-transition",
+      "title": "EV 전환 프로그램",
+      "category": "Electric Vehicle",
+      "location": "비엔티안, 라오스",
+      "capacity": "10,000 vehicles/year",
+      "status": "확장 중",
+      "description": "내연기관 차량을 전기차로 전환하는 프로그램으로, 충전 인프라 구축과 함께 도시 대기질 개선에 기여합니다.",
+      "image": "/projects/ev-1.jpg",
+      "features": [
+        "연간 10,000대 EV 전환",
+        "충전 인프라 네트워크 구축",
+        "탄소감축 인증 획득",
+        "지속가능한 모빌리티 실현"
+      ],
+      "timeline": "2023-2028",
+      "carbonReduction": "50,000 tCO₂/year"
+    }
+  ]
+}

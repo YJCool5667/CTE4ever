@@ -1,0 +1,58 @@
+{
+  "projects": [
+    {
+      "id": "oudomxay-solar",
+      "title": "Oudomxay 100MW Solar PV Plant",
+      "category": "Solar Energy",
+      "location": "Oudomxay, Laos",
+      "capacity": "100MW",
+      "status": "Under Development",
+      "description": "Laos' largest solar PV project, generating 150GWh of clean electricity annually to power approximately 60,000 households.",
+      "image": "/projects/solar-1.jpg",
+      "features": [
+        "100MW solar PV system",
+        "150GWh annual electricity generation",
+        "Power supply for 60,000 households",
+        "75,000 tons CO₂ reduction per year"
+      ],
+      "timeline": "2024-2026",
+      "carbonReduction": "75,000 tCO₂/year"
+    },
+    {
+      "id": "biogas-ess",
+      "title": "Biogas + ESS Project",
+      "category": "Biogas & Storage",
+      "location": "Vientiane, Laos",
+      "capacity": "5MW + 10MWh",
+      "status": "Operational",
+      "description": "An integrated energy system combining biogas from eco-friendly farms with ESS, achieving stable power supply and carbon reduction simultaneously.",
+      "image": "/projects/biogas-1.jpg",
+      "features": [
+        "Connected to 20 eco-friendly farms",
+        "5MW biogas power generation",
+        "10MWh ESS energy storage",
+        "25,000 tons CO₂ reduction per year"
+      ],
+      "timeline": "2023-2024",
+      "carbonReduction": "25,000 tCO₂/year"
+    },
+    {
+      "id": "ev-transition",
+      "title": "EV Transition Program",
+      "category": "Electric Vehicle",
+      "location": "Vientiane, Laos",
+      "capacity": "10,000 vehicles/year",
+      "status": "Expanding",
+      "description": "A program converting combustion engine vehicles to electric vehicles, contributing to urban air quality improvement along with charging infrastructure development.",
+      "image": "/projects/ev-1.jpg",
+      "features": [
+        "10,000 EV conversions per year",
+        "Charging infrastructure network",
+        "Carbon reduction certification",
+        "Sustainable mobility realization"
+      ],
+      "timeline": "2023-2028",
+      "carbonReduction": "50,000 tCO₂/year"
+    }
+  ]
+}

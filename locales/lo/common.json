@@ -1,0 +1,90 @@
+{
+  "nav": {
+    "home": "ໜ້າຫຼັກ",
+    "about": "ກ່ຽວກັບພວກເຮົາ",
+    "business": "ຂອບເຂດທຸລະກິດ",
+    "projects": "ໂຄງການ",
+    "impact": "ຜົນກະທົບ",
+    "actions": "ກິດຈະກໍາ",
+    "contact": "ຕິດຕໍ່"
+  },
+  "home": {
+    "title": "CTE",
+    "subtitle": "Climate-Tech Carbon Credit Business Development",
+    "heading": "ຄາບອນນິວຕຣອນໃນ ສປປ ລາວ,\nວິທີແກ້ໄຂພະລັງງານທີ່ຍືນຍົງ",
+    "stats": {
+      "solar": {
+        "value": "300MW+",
+        "label": "ການພັດທະນາໂຄງການແສງຕາເວັນ (Solar PV)"
+      },
+      "farms": {
+        "value": "20 ຈຸດ+",
+        "label": "ຟາມເພື່ອສິ່ງແວດລ້ອມ"
+      },
+      "carbon": {
+        "value": "100k tCO₂/ປີ",
+        "label": "ປະລິມານການຫຼຸດ CO₂ ປະຈໍາປີ"
+      },
+      "ev": {
+        "value": "10,000 ຄັນ/ປີ",
+        "label": "ການແປງໄປໃຊ້ຍານພາຫະນະໄຟຟ້າ (EV)"
+      }
+    },
+    "cta": {
+      "about": "ເບິ່ງຂໍ້ມູນບໍລິສັດ",
+      "projects": "ເບິ່ງໂຄງການ"
+    }
+  },
+  "footer": {
+    "tagline": "ຄາບອນນິວຕຣອນໃນລາວ ແລະ ວິທີແກ້ໄຂພະລັງງານທີ່ຍືນຍົງ",
+    "business": {
+      "title": "ຂອບເຂດທຸລະກິດ",
+      "clean_energy": "ການພັດທະນາພະລັງງານທົນທານ",
+      "mitigation": "ໂຄງການຫຼຸດກາຊເຮືອນກະຈົກສາກົນ",
+      "ev": "ໂຄງການປ່ຽນຜ່ານໄປສູ່ EV",
+      "actions": "ກິດຈະກໍາໃນລາວ"
+    },
+    "projects": {
+      "title": "ໂຄງການສໍາຄັນ",
+      "oudomxay": "ແສງຕາເວັນ 100MW ທີ່ ອຸດົມໄຊ",
+      "biogas": "ໄບໂອແກັສ + ESS",
+      "mitigation": "ໂຄງການຫຼຸດກາຊເຮືອນກະຈົກສາກົນ"
+    },
+    "contact": {
+      "title": "ຕິດຕໍ່",
+      "email": "paulyang@ctoe.co.kr",
+      "address": "NH Digital Innovation Campus ຫ້ອງ 509, ຢາງແຈ, ໂຊວລ"
+    },
+    "copyright": "© 2025 CTE Co., Ltd. All rights reserved."
+  },
+  "about": {
+    "title": "ກ່ຽວກັບພວກເຮົາ",
+    "description": "CTE ສະໜອງວິທີແກ້ໄຂດ້ານພະລັງງານທີ່ຍືນຍົງແລະຄາບອນນິວຕຣອນ."
+  },
+  "business": {
+    "title": "ຂອບເຂດທຸລະກິດ",
+    "description": "ພວກເຮົາພັດທະນາພະລັງງານສະອາດ, ໂຄງການຫຼຸດກາຊເຮືອນກະຈົກສາກົນ, ແລະໂຄງການປ່ຽນຜ່ານໄປສູ່ EV."
+  },
+  "projects": {
+    "title": "ໂຄງການ",
+    "description": "ຄົ້ນພົບໂຄງການສໍາຄັນຂອງ CTE."
+  },
+  "impact": {
+    "title": "ຜົນກະທົບ",
+    "description": "ສຳຫຼວດຜົນກະທົບທາງບວກຂອງພວກເຮົາຕໍ່ສິ່ງແວດລ້ອມແລະສັງຄົມ."
+  },
+  "actions": {
+    "title": "ກິດຈະກໍາ",
+    "description": "ຮຽນຮູ້ກ່ຽວກັບກິດຈະກໍາຕົ້ນຕໍຂອງ CTE ໃນ ສປປ ລາວ."
+  },
+  "contact": {
+    "title": "ຕິດຕໍ່",
+    "description": "ກະລຸນາໃຊ້ຂໍ້ມູນຂ້າງລຸ່ມເພື່ອຕິດຕໍ່ CTE."
+  },
+  "common": {
+    "company_name": "Climate-Tech Energy, Carbon To Energy",
+    "read_more": "ອ່ານເພີ່ມເຕີມ",
+    "learn_more": "ຮຽນຮູ້ເພີ່ມເຕີມ",
+    "view_all": "ເບິ່ງທັງໝົດ"
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "nav": {
+    "home": "홈",
+    "about": "회사소개",
+    "business": "사업영역",
+    "projects": "프로젝트",
+    "impact": "사업가치",
+    "actions": "주요활동",
+    "contact": "연락처"
+  },
+  "home": {
+    "title": "CTE",
+    "subtitle": "Climate-Tech Carbon Credit Business Development",
+    "heading": "라오스 탄소중립,\n지속가능한 에너지 솔루션",
+    "stats": {
+      "solar": {
+        "value": "300MW+",
+        "label": "태양광발전소 개발"
+      },
+      "farms": {
+        "value": "20개소+",
+        "label": "친환경농장"
+      },
+      "carbon": {
+        "value": "10만tCO₂/년",
+        "label": "탄소감축량"
+      },
+      "ev": {
+        "value": "10,000대/년",
+        "label": "EV전환"
+      }
+    },
+    "cta": {
+      "about": "회사 소개 보기",
+      "projects": "프로젝트 둘러보기"
+    }
+  },
+  "footer": {
+    "tagline": "라오스 탄소중립, 지속가능한 에너지 솔루션",
+    "business": {
+      "title": "사업 영역",
+      "clean_energy": "청정에너지 개발",
+      "mitigation": "국제감축사업",
+      "ev": "EV 전환 사업",
+      "actions": "라오스 활동"
+    },
+    "projects": {
+      "title": "주요 프로젝트",
+      "oudomxay": "우돔싸이 100MW 태양광",
+      "biogas": "바이오가스+ESS 프로젝트",
+      "mitigation": "국제감축사업"
+    },
+    "contact": {
+      "title": "연락처",
+      "email": "paulyang@ctoe.co.kr",
+      "address": "서울 양재동 NH디지털혁신캠퍼스509호"
+    },
+    "copyright": "© 2025 CTE Co., Ltd. All rights reserved."
+  },
+  "about": {
+    "title": "회사소개",
+    "description": "CTE는 탄소중립과 지속가능한 에너지 솔루션을 제공하는 기업입니다."
+  },
+  "business": {
+    "title": "사업영역",
+    "description": "청정에너지 개발, 국제감축사업, EV 전환 사업을 진행하고 있습니다."
+  },
+  "projects": {
+    "title": "프로젝트",
+    "description": "CTE의 주요 프로젝트를 소개합니다."
+  },
+  "impact": {
+    "title": "사업가치",
+    "description": "환경과 사회에 긍정적인 영향을 미치는 우리의 가치를 확인하세요."
+  },
+  "actions": {
+    "title": "주요활동",
+    "description": "라오스에서 진행 중인 CTE의 주요 활동을 소개합니다."
+  },
+  "contact": {
+    "title": "연락처",
+    "description": "CTE에 문의하시려면 아래 정보를 이용해주세요."
+  },
+  "common": {
+    "company_name": "Climate-Tech Energy, Carbon To Energy",
+    "read_more": "자세히 보기",
+    "learn_more": "더 알아보기",
+    "view_all": "전체 보기"
+  }
+}
